@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
 # Builds the Apache Thrift compiler from Apache's source release into <dir>/thrift, for the apps
 # whose build generates Thrift code. Ubuntu's thrift-compiler (0.19 on 24.04) generates code that
-# does not compile against libthrift 0.24, so the version here follows thrift.version in
+# does not compile against libthrift 0.25, so the version here follows thrift.version in
 # thrift-calculator/pom.xml. Needs bison, flex, g++ and make.
 #
 #   .github/scripts/thrift-compiler.sh <dir>
 set -euo pipefail
 
-version=0.24.0
-sha256=e0fa5839a4c5c1d631b0931cf2c554ebbfa4e2fee3a9fb3ffd4f82ce4396c6e4
+version=0.25.0
+sha256=66da4707214c54c94bac082103dc67adaf9e08925662700f269170a7b534b214
 dest="$1"
 work="$(mktemp -d)"
 trap 'rm -rf "$work"' EXIT

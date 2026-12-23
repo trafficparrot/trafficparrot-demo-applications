@@ -8,7 +8,7 @@ The application needs Java 17 or later.
 
 The zip does not contain IBM's MQ client. Download ```com.ibm.mq.jakarta.client.jar``` from Maven Central
 and save it as ```mobile-onboarding/lib/com.ibm.mq.jakarta.client.jar``` in the unzipped application:
-https://repo1.maven.org/maven2/com/ibm/mq/com.ibm.mq.jakarta.client/10.0.0.5/com.ibm.mq.jakarta.client-10.0.0.5.jar
+https://repo1.maven.org/maven2/com/ibm/mq/com.ibm.mq.jakarta.client/10.0.0.6/com.ibm.mq.jakarta.client-10.0.0.6.jar
 
 It is the same jar Traffic Parrot uses, so one download serves both: https://trafficparrot.com/documentation/latest/jms.html#ibm-mq-libs
 

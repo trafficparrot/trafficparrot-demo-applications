@@ -39,7 +39,7 @@ Both applications need Java 17 or later.
 
 Neither zip contains IBM's MQ client, so both applications need it before they will start. It is the same jar Traffic Parrot needs, so download it once and use it in all three places.
 
-Download ```com.ibm.mq.jakarta.client.jar``` from Maven Central: https://repo1.maven.org/maven2/com/ibm/mq/com.ibm.mq.jakarta.client/10.0.0.5/com.ibm.mq.jakarta.client-10.0.0.5.jar
+Download ```com.ibm.mq.jakarta.client.jar``` from Maven Central: https://repo1.maven.org/maven2/com/ibm/mq/com.ibm.mq.jakarta.client/10.0.0.6/com.ibm.mq.jakarta.client-10.0.0.6.jar
 
 Unzip both applications and save a copy of that file as ```com.ibm.mq.jakarta.client.jar``` in each ```lib``` directory:
 * ```mobile-network-hardware/lib/com.ibm.mq.jakarta.client.jar```
