@@ -10,7 +10,7 @@
 
     <properties>
         <maven.compiler.release>17</maven.compiler.release>
-        <jetty.version>12.1.15</jetty.version>
+        <jetty.version>12.1.16</jetty.version>
     </properties>
 
     <dependencies>
@@ -39,7 +39,7 @@
         <dependency>
             <groupId>com.rabbitmq</groupId>
             <artifactId>amqp-client</artifactId>
-            <version>5.38.0</version>
+            <version>5.39.0</version>
         </dependency>
     </dependencies>
 
